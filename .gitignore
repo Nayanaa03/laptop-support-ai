@@ -1,0 +1,17 @@
+
+💡 This is **short + clean + interview-safe**.
+
+---
+
+## 🚫 `.gitignore`
+Prevents junk & secrets from going to GitHub.
+
+```txt
+__pycache__/
+.env
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.vscode/
+.idea/
